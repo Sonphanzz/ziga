@@ -1,0 +1,46 @@
+Pikafish WebSocket dang chay tai ws://127.0.0.1:8765
+Engine: D:\pikafish-web-to-local-main\pikafish-web-to-local-main\Pikafish.2026-01-02\Windows\pikafish-avx2.exe
+Tampermonkey da ket noi
+> uci
+< Pikafish 2026-01-02 by the Pikafish developers (see AUTHORS file)
+< id name Pikafish 2026-01-02
+< id author the Pikafish developers (see AUTHORS file)
+< option name Debug Log File type string default <empty>
+< option name NumaPolicy type string default auto
+< option name Threads type spin default 1 min 1 max 1024
+< option name Hash type spin default 16 min 1 max 33554432
+< option name Clear Hash type button
+< option name Ponder type check default false
+< option name MultiPV type spin default 1 min 1 max 128
+< option name Move Overhead type spin default 10 min 0 max 5000
+< option name nodestime type spin default 0 min 0 max 10000
+< option name UCI_ShowWDL type check default false
+< option name EvalFile type string default pikafish.nnue
+< uciok
+> setoption name EvalFile value D:\pikafish-web-to-local-main\pikafish-web-to-local-main\Pikafish.2026-01-02\Windows\pikafish.nnue
+> isready
+< readyok
+> isready
+< readyok
+> ucinewgame
+> position fen rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1
+> go movetime 300
+< info string Available processors: 0-7
+< info string Using 1 thread
+< info string NNUE evaluation using D:\pikafish-web-to-local-main\pikafish-web-to-local-main\Pikafish.2026-01-02\Windows\pikafish.nnue (64MiB, (62185, 1024, 15, 32, 1))
+< info string Network replica 1: Shared memory.
+< info depth 1 seldepth 3 multipv 1 score cp -16 nodes 51 nps 51000 hashfull 0 tbhits 0 time 1 pv c3c4
+< info depth 2 seldepth 3 multipv 1 score cp 15 nodes 106 nps 106000 hashfull 0 tbhits 0 time 1 pv c3c4
+< info depth 3 seldepth 4 multipv 1 score cp 41 nodes 168 nps 168000 hashfull 0 tbhits 0 time 1 pv c3c4
+< info depth 4 seldepth 5 multipv 1 score cp 56 nodes 699 nps 233000 hashfull 0 tbhits 0 time 3 pv g3g4
+< info depth 5 seldepth 8 multipv 1 score cp 37 nodes 2347 nps 335285 hashfull 1 tbhits 0 time 7 pv b2e2 b9c7 b0c2 a9b9 a0b0 c6c5
+< info depth 6 seldepth 7 multipv 1 score cp 37 nodes 2403 nps 343285 hashfull 1 tbhits 0 time 7 pv b2e2 b9c7 b0c2 a9b9 a0b0 c6c5
+< info depth 7 seldepth 11 multipv 1 score cp 36 nodes 2749 nps 305444 hashfull 2 tbhits 0 time 9 pv b2e2 b9c7 b0c2 a9b9 a0b0 g9e7 h0g2 g6g5
+< info depth 8 seldepth 18 multipv 1 score cp 29 nodes 7966 nps 346347 hashfull 3 tbhits 0 time 23 pv c3c4 g6g5 g0e2 b9a7 b0c2 h9g7 g3g4 g5g4
+< info depth 9 seldepth 12 multipv 1 score cp 31 nodes 9189 nps 328178 hashfull 4 tbhits 0 time 28 pv c3c4 h7e7 h0g2 h9g7 i0h0 i9h9 b0c2
+< info depth 10 seldepth 13 multipv 1 score cp 29 nodes 15810 nps 359318 hashfull 8 tbhits 0 time 44 pv c3c4 b7c7 h2e2 h9g7 b0c2 c6c5 c2d4 c5c4 d4f5
+< info depth 11 seldepth 16 multipv 1 score cp 30 nodes 19518 nps 368264 hashfull 10 tbhits 0 time 53 pv h2e2 h9g7 h0g2 c6c5 i0h0 i9h9 b2c2 g6g5
+< info depth 12 seldepth 24 multipv 1 score cp 27 nodes 45245 nps 367845 hashfull 21 tbhits 0 time 123 pv h2e2 h9g7 h0g2 i9h9 i0h0 h7h3 c3c4 g6g5 b2b4 b7c7 g3g4 c6c5 b4a4 c5c4
+< info depth 13 seldepth 28 multipv 1 score cp 23 nodes 88388 nps 394589 hashfull 34 tbhits 0 time 224 pv c3c4 b7c7 c0e2 b9a7 b0c2 a9b9 a0b0 h9g7 g3g4 b9b5 h0g2
+< info depth 14 seldepth 23 multipv 1 score cp 23 upperbound nodes 118758 nps 395860 hashfull 48 tbhits 0 time 300 pv c3c4 b7c7
+< bestmove c3c4 ponder b7c7
